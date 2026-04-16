@@ -8,3 +8,4 @@ Route::get('/', function () {
 });
 
 Route::resource('students', StudentController::class);
+Route::post('students/bulk-delete', [StudentController::class, 'bulkDelete'])->name('students.bulkDelete');
